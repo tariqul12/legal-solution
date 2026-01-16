@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>legel</title>
+     <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- Tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+        --color-main: #B68C5A;
+        --color-nav-menu: #707070;
+      }
+      .EBGaramond{
+        font-family: "EB Garamond", serif;
+      }
+      .poppins{
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="poppins">
+    <header class="max-w-[70%] mx-auto">
+      <div class="navbar">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                <li class="text-nav-menu text-base"><a>Home </a></li>
+                <li class="text-nav-menu text-base"><a href="">Services <i class="fa-solid fa-angle-right"></i></a></li>
+                <li class="text-nav-menu text-base"><a>Cases <i class="fa-solid fa-angle-right"></i></a></li>
+                <li class="text-nav-menu text-base"><a>Blog <i class="fa-solid fa-angle-right"></i></a></li>
+                <li class="text-nav-menu text-base"><a>Contact Us <i class="fa-solid fa-angle-right"></i></a></li>
+            </ul>
+          </div>
+          <a class=""><img src="./images/logo2.png" alt=""></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li class="text-nav-menu text-base"><a>Home </a></li>
+            <li class="text-nav-menu text-base"><a href="">Services <i class="fa-solid fa-angle-right"></i></a></li>
+            <li class="text-nav-menu text-base"><a>Cases <i class="fa-solid fa-angle-right"></i></a></li>
+            <li class="text-nav-menu text-base"><a>Blog <i class="fa-solid fa-angle-right"></i></a></li>
+            <li class="text-nav-menu text-base"><a>Contact Us <i class="fa-solid fa-angle-right"></i></a></li>
+          </ul>
+        </div>
+        <div class="navbar-end">
+          <a class="py-2 px-4 rounded-md bg-main font-bold text-white">Free Consultation</a>
+        </div>
+      </div>
+    </header>
+    <main class="max-w-[70%] mx-auto">
+        <!-- Hero section -->
+        <div class="bg-[url(./images/banner.png)] bg-cover bg-center bg-no-repeat rounded-md py-10">
+            <div class="inset-0 bg-black/50"></div>
+            <h1 class="EBGaramond text-6xl text-white font-extrabold text-center pt-20 pb-10 z-10">We Provide Effective <br> Legal Solutions</h1>
+            <p class="text-white text-nav-menu text-sm text-center w-[70%] mx-auto py-5 z-10">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+            <div class="flex justify-center gap-2 py-10 z-10">
+                <input type="text" name="" class="bg-white w-100 rounded-md p-2" placeholder="Search your services" id="" />
+                <button class="py-2 px-4 rounded-md bg-main font-bold text-white">Search</button>
+            </div>
+        </div>
+
+        <section class="py-15">
+            <div class="text-center">
+                <h1 class="text-3xl font-extrabold EBGaramond">The Legal Practice Area</h1>
+                <p class="py-6 text-[#707070] text-sm w-[70%] mx-auto">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-1 border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-1  border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-1 md:border-r-0 border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-1 border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-1 border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="text-center p-5 hover:bg-linear-to-t from-red-50 to-red-300 md:border-t-0 md:border-s-0 md:border-r-0 md:border-1 border-[#707070] border-solid">
+                    <img src="images/business.png" class="" alt="" />
+                    <h1 class="text-xl font-bold EBGaramond">Business Law</h1>
+                    <p class="text-sm mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                    <a href="" class="bg-main p-2 rounded-full text-white"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <section class="py-12">
+               <div class="text-center">
+                <h1 class="text-3xl font-extrabold EBGaramond">What Our Client Say</h1>
+                <p class="py-6 text-[#707070] text-sm w-[70%] mx-auto">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+            </div>
+              <div class="carousel w-full">
+                <div id="item1" class="carousel-item w-full">
+                  <img
+                    src="images/banner.png"
+                    class="w-full" />
+                </div>
+                <div id="item2" class="carousel-item w-full">
+                  <img
+                    src="images/banner.png"
+                    class="w-full" />
+                </div>
+                <div id="item3" class="carousel-item w-full">
+                  <img
+                    src="images/banner.png"
+                    class="w-full" />
+                </div>
+                <div id="item4" class="carousel-item w-full">
+                  <img
+                    src="images/banner.png"
+                    class="w-full" />
+                </div>
+              </div>
+              <div class="flex w-full justify-center gap-2 py-2">
+                <a href="#item1" class="btn btn-xs">1</a>
+                <a href="#item2" class="btn btn-xs">2</a>
+                <a href="#item3" class="btn btn-xs">3</a>
+                <a href="#item4" class="btn btn-xs">4</a>
+              </div>
+            </section>
+        </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
